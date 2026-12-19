@@ -173,7 +173,7 @@ public final class MusicBot extends ListenerAdapter {
                     event.reply("Nothing is playing right now.").setEphemeral(true).queue();
                 } else {
                     event.replyEmbeds(nowPlayingEmbed(state))
-        .addComponents(ActionRow.of(playerButtons())).queue();
+        .addComponents(ActionRow.of(java.util.Arrays.asList(playerButtons()))).queue();
                 }
             }
             case "247" -> {
